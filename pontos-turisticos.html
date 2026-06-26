@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recife Antigo - Outros Pontos Turísticos</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9fb;
+            color: #333;
+        }
+        nav {
+            background-color: #2d3748;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover, nav a.active {
+            background-color: #3182ce;
+        }
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1615217435198-d8924b130a10?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        .tourist-spot {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .spot-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background-color: #1a202c;
+            color: #a0aec0;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO (Link para voltar para a home) -->
+    <nav>
+        <a href="index.html">Marco Zero</a>
+        <a href="pontos-turisticos.html" class="active">Mais Pontos Turísticos</a>
+    </nav>
+
+    <header>
+        <h1>Roteiro pelo Recife Antigo</h1>
+        <p>Descubra encantos escondidos nas calçadas históricas da ilha</p>
+    </header>
+
+    <main>
+        
+        <!-- Ponto Turístico 1: Rua do Bom Jesus -->
+        <article class="tourist-spot">
+            <h2>1. Rua do Bom Jesus</h2>
+            <p>
+                Eleita uma das <strong>ruas mais bonitas do mundo</strong> por publicações internacionais, a <em>Rua do Bom Jesus</em> exala história. Com seus casarios coloridos do período colonial, chão de paralelepípedo e palmeiras imperiais, ela abriga a <strong>Sinagoga Kahal Zur Israel</strong>, a primeira sinagoga das Américas. Aos domingos, a rua ganha ainda mais vida com a tradicional feirinha de artesanato local.
+            </p>
+            <!-- Imagem ilustrativa remetendo à arquitetura colorida do Recife Antigo -->
+            <img src="https://images.unsplash.com/photo-1597843786271-1d527c735623?auto=format&fit=crop&w=800&q=80" alt="Arquitetura colorida e histórica na icônica Rua do Bom Jesus" class="spot-image">
+        </article>
+
+        <!-- Ponto Turístico 2: Paço do Frevo -->
+        <article class="tourist-spot">
+            <h2>2. Paço do Frevo</h2>
+            <p>
+                O <strong style="color: #e53e3e;">Paço do Frevo</strong> é um lugar dedicado à salvaguarda e celebração do ritmo que é a alma de Pernambuco. Localizado bem próximo à Praça do Marco Zero, este museu dinâmico oferece exposições interativas, painéis com letras de músicas históricas e janelas de vidro coloridas que proporcionam um visual magnífico do bairro. É um espaço onde a dança, a música e a história se misturam em um turbilhão de cores.
+            </p>
+            <!-- Imagem representando a energia das águas e pontes culturais de Recife -->
+            <img src="https://images.unsplash.com/photo-1629141443657-6178e22ff2da?auto=format&fit=crop&w=800&q=80" alt="Bairro do Recife Antigo, lar do Paço do Frevo" class="spot-image">
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido com ❤️ para fins de estudo sobre o turismo de Pernambuco.</p>
+    </footer>
+
+</body>
+</html>
